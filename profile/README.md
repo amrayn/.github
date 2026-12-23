@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/amrayn/.github/main/assets/logo.png?vb" width="256px">
+  <img src="https://raw.githubusercontent.com/amrayn/.github/main/assets/logo.png?vb3" width="256px">
  </p>
 
 Assalamu alaykum wa rahmatullahi wa barakaatuh,
